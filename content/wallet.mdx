@@ -37,27 +37,28 @@ View all your past transactions in the wallet interface. Each transaction shows:
 
 ## Wallet Linking
 
-Wallet Linking lets you connect external EVM wallets to your WaaP account. Linked wallets are grouped with your primary WaaP wallet into an identity cluster, which lets supported apps recognise that those wallets belong to you.
+Wallet Linking lets you connect external EVM wallets to your WaaP account. Websites that you allow can see your linked wallets.
 
-Linking is not a transfer of assets. It does not merge balances or automatically change your Passport score.
+Linking does not move assets and does not merge balances.
 
 ### How to link a wallet
 
 1. Open **Your Account** in the wallet sidebar.
 2. Under **Linked Wallets**, select **Link a New Wallet**.
-3. Connect via browser wallet (MetaMask, Rabby) or WalletConnect.
-4. Sign the message in your external wallet to prove you own it.
-5. The wallet appears in your Linked Wallets list.
+3. Select **Browser wallet** (for example MetaMask or Rabby) or **WalletConnect**.
+4. Sign the message in your external wallet to prove that you own it.
+5. **Wallet linked** shows, and the wallet is in your **Linked Wallets** list.
 
-**Note:** Sui wallets and linking a second WaaP wallet are not yet supported.
+**Note:** Solana wallets, Sui wallets and a second WaaP wallet show as **Soon**. You cannot link them yet.
 
 ### How to unlink a wallet
 
-Open **Your Account → Linked Wallets**, open the **⋯** menu on the wallet, and select **Unlink wallet**. This starts a 30-day cooldown before the address can be linked to a different account. During those 30 days:
+Open **Your Account → Linked Wallets**, open the **⋯** menu on the wallet, and select **Unlink wallet**. Then select **Start 30-day unlink**. During those 30 days:
 
-- The wallet's stamps stop counting for your account immediately.
+- Websites can no longer see the wallet on your account.
 - The wallet does not use one of your 5 slots, so you can link another wallet.
-- You can cancel the unlink from the same **⋯** menu to restore it.
+- No other account can link the wallet.
+- You can select **Restore** in the same **⋯** menu to make the wallet active again.
 
 After 30 days, the wallet is removed and any account can link it.
 
@@ -65,8 +66,8 @@ After 30 days, the wallet is removed and any account can link it.
 
 - EVM wallets only.
 - Up to 5 active linked wallets per account.
-- Each address can only be linked to one account at a time.
+- Each address links to one account at a time.
 
 ### Website access
 
-A website that uses WaaP must ask your permission before it can see or change your linked wallets. To remove a site's access, go to **Settings → Privacy & security → Linked-wallet access** and select **Remove access**.
+A website that uses WaaP must ask your permission before it can see or change your linked wallets. To remove a site's access, go to **Settings → Privacy & Security → Linked-wallet access** and select **Remove access**.
